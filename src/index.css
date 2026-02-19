@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&display=swap');
+@import "tailwindcss"; 
+
+@theme {
+  /* fonts */
+  --font-space-grotesk:"Plus Jakarta Sans", sans-serif;
+
+  /* colors */
+  --color-primary-dark:#1A1A1A;
+  --color-primary-blue: #E5972A;
+  
+
+ 
+}
+@layer {
+  .custom-padding {
+    @apply px-4 md:px-9 lg:px-16 xl:px-20 2xl:px-30;
+  }
+ 
+  h1 {
+    @apply text-3xl lg:text-4xl xl:text-5xl 2xl:text-6xl;
+  }
+  
+  p {
+    @apply md:text-lg;
+  } 
+  .floating-element {
+    animation: float 3s ease-in-out infinite;
+  }
+}
+
+body {
+  overflow-x: hidden !important;
+  font-family: var(--font-space-grotesk);
+}
+/* Define the keyframes animation */
+@keyframes float {
+    0% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-15px);
+    }
+    100% {
+      transform: translateY(0);
+    }
+  }
+  .font-u{
+    font-family: "Aref Ruqaa", serif;
+  }
+  /* Create a class to apply the animation */
+  .float-animation {
+    animation: float 3s ease-in-out infinite;
+    will-change: transform;
+    backface-visibility: hidden;
+  }
+  
+  
+
+
+   
+
